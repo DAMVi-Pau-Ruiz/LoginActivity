@@ -1415,8 +1415,7 @@ MonoBehaviour:
   toggles:
   - {fileID: 1484711890}
   - {fileID: 519463694}
-  texts:
-  - {fileID: 1049190490}
+  feedbackText: {fileID: 1049190490}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -3559,6 +3558,50 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RectMask2D
   m_Padding: {x: -8, y: -5, z: -8, w: -5}
   m_Softness: {x: 0, y: 0}
+--- !u!1 &1044997810
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1044997811}
+  - component: {fileID: 1044997812}
+  m_Layer: 0
+  m_Name: SceneManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1044997811
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1044997810}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1044997812
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1044997810}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d42ec26c8cb376459a64c60a34baf02, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneManager
 --- !u!1 &1049190488
 GameObject:
   m_ObjectHideFlags: 0
@@ -3616,7 +3659,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: HOLA MUNDO
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1df8cdfbbd31bed4bbd8f923353a0427, type: 2}
   m_sharedMaterial: {fileID: 6737648891366855496, guid: 1df8cdfbbd31bed4bbd8f923353a0427, type: 2}
@@ -5366,8 +5409,7 @@ MonoBehaviour:
   - {fileID: 2002319440}
   toggles:
   - {fileID: 1352142309}
-  texts:
-  - {fileID: 1836838860}
+  feedbackText: {fileID: 1836838860}
 --- !u!1 &1591918735
 GameObject:
   m_ObjectHideFlags: 0
@@ -6071,7 +6113,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: HOLA MUNDO
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1df8cdfbbd31bed4bbd8f923353a0427, type: 2}
   m_sharedMaterial: {fileID: 6737648891366855496, guid: 1df8cdfbbd31bed4bbd8f923353a0427, type: 2}
@@ -6151,6 +6193,50 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1836838858}
   m_CullTransparentMesh: 1
+--- !u!1 &1873685134
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1873685136}
+  - component: {fileID: 1873685135}
+  m_Layer: 0
+  m_Name: UserSessionManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1873685135
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1873685134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54837879da3fd7a4eb3e7bea716ff998, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UserSession
+--- !u!4 &1873685136
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1873685134}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1882625168
 GameObject:
   m_ObjectHideFlags: 0
@@ -6496,6 +6582,7 @@ MonoBehaviour:
   password2Toggle: {fileID: 519463694}
   feedbackText: {fileID: 1049190490}
   databaseManager: {fileID: 1591918736}
+  panelsManager: {fileID: 1636936641}
 --- !u!1 &2002319438
 GameObject:
   m_ObjectHideFlags: 0
@@ -6926,3 +7013,5 @@ SceneRoots:
   - {fileID: 1636936642}
   - {fileID: 1986142952}
   - {fileID: 1591918737}
+  - {fileID: 1044997811}
+  - {fileID: 1873685136}

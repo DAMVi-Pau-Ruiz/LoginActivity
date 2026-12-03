@@ -26,12 +26,14 @@ public class LoginManager : MonoBehaviour
         TogglePasswordVisibility(passwordToggle.isOn);
         loginButton.onClick.AddListener(Login);
         passwordToggle.onValueChanged.AddListener(TogglePasswordVisibility);
+        feedbackText.text = "";
     }
 
     private void Login()
     {
         string username = usernameInput.text;
         string password = passwordInput.text;
+        int userID;
 
         string feedback = "";
 
@@ -45,7 +47,14 @@ public class LoginManager : MonoBehaviour
         }
         else
         {
-            feedback = databaseManager.LoginUser(username, password);
+            bool success = databaseManager.LoginUser(username, password, out feedback, out userID);
+
+            if (success)
+            {
+                feedback = "";
+                UserSession.Instance.SetUserID(userID);
+                SceneManager.Instance.LoadScene("Game");
+            }
         }
 
         feedbackText.text = feedback;

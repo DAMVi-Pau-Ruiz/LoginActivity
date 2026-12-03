@@ -7,10 +7,12 @@ public class ClearInputs : MonoBehaviour
 {
     [SerializeField] private TMP_InputField[] inputs;
     [SerializeField] private Toggle[] toggles;
-    [SerializeField] private TMP_Text[] texts;
+    [SerializeField] private TMP_Text feedbackText;
 
     private void OnDisable()
     {
+        Debug.Log("ClearInputs desactivado");
+
         foreach (TMP_InputField input in inputs)
         {
             input.text = "";
@@ -21,9 +23,6 @@ public class ClearInputs : MonoBehaviour
             toggle.isOn = false;
         }
 
-        foreach (TMP_Text text in texts)
-        {
-            text.text = "";
-        }
+        feedbackText.text = string.Empty;
     }
 }

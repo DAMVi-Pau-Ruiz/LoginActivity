@@ -34,17 +34,19 @@ public class DatabaseManager : MonoBehaviour
         return dbConnection;
     }
 
-    public string RegisterUser(string username, string password)
+    public bool RegisterUser(string username, string password, out string feedback)
     {
 
         if (string.IsNullOrWhiteSpace(username))
         {
-            return "Username cannot be empty.";
+            feedback = "Username cannot be empty.";
+            return false;
         }
 
         if (password.Length < 8 || string.IsNullOrWhiteSpace(password))
         {
-            return "Password must be at least 8 characters long and don't use special characters.";
+            feedback = "Password must be at least 8 characters long and don't use special characters.";
+            return false;
         }
 
         using (IDbConnection dbConnection = CreateAndOpenDatabase())
@@ -63,7 +65,8 @@ public class DatabaseManager : MonoBehaviour
 
                 if (userCount > 0)
                 {
-                    return "Username already exists.";
+                    feedback = "Username already exists.";
+                    return false;
                 }
             }
 
@@ -89,27 +92,33 @@ public class DatabaseManager : MonoBehaviour
                     dbCommandInsertUser.ExecuteNonQuery();
 
                     Debug.Log("Usuario registrado correctamente");
-                    return "Registration completed successfully!";
+                    feedback = "Registration completed successfully!";
+                    return true;
                 }
-                catch (System.Exception e)
+                catch (System.Exception)
                 {
                     Debug.Log("Error al crear usuario");
-                    return "An unexcepted database error ocurred.";
+                    feedback = "An unexcepted database error ocurred.";
+                    return false;
                 }
             }
         }
     }
 
-    public string LoginUser(string username, string password)
+    public bool LoginUser(string username, string password, out string feedback, out int userID)
     {
+        userID = -1;
+
         if (string.IsNullOrWhiteSpace(username))
         {
-            return "Username cannot be empty.";
+            feedback = "Username cannot be empty.";
+            return false;
         }
 
         if (string.IsNullOrWhiteSpace(password))
         {
-            return "Password cannot be empty.";
+            feedback = "Password cannot be empty.";
+            return false;
         }
 
         using (IDbConnection dbConnection = CreateAndOpenDatabase())
@@ -128,7 +137,8 @@ public class DatabaseManager : MonoBehaviour
 
                 if (userCount == 0)
                 {
-                    return "Username not found.";
+                    feedback = "Username not found.";
+                    return false;
                 }
             }
 
@@ -151,11 +161,28 @@ public class DatabaseManager : MonoBehaviour
 
                 if (passwordCount == 0)
                 {
-                    return "Incorrect password.";
+                    feedback = "Incorrect password.";
+                    return false;
                 }
             }
+
+            using (IDbCommand dbCommandGetUserID = dbConnection.CreateCommand())
+            {
+                dbCommandGetUserID.CommandText =
+                    "SELECT UserID FROM Users WHERE Username = @Username";
+
+                IDbDataParameter usernameParameter = dbCommandGetUserID.CreateParameter();
+                usernameParameter.ParameterName = "@Username";
+                usernameParameter.Value = username;
+                dbCommandGetUserID.Parameters.Add(usernameParameter);
+
+                userID = System.Convert.ToInt32(dbCommandGetUserID.ExecuteScalar());
+            }
+
+
         }
-        return "Login successful!";
+        feedback = "Login successful!";
+        return true;
     }
 
 }

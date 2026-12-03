@@ -20,8 +20,9 @@ public class RegisterManager : MonoBehaviour
     [Header("FeedbackText")]
     [SerializeField] private TMP_Text feedbackText;
 
-    [Header("Database")]
+    [Header("Script References")]
     [SerializeField] private DatabaseManager databaseManager;
+    [SerializeField] private PanelsManager panelsManager;
 
     private void Start()
     {
@@ -52,12 +53,23 @@ public class RegisterManager : MonoBehaviour
         {
             feedback = "Passwords don't match.";
         }
+        else if (!IsValidPassword(password))
+        {
+            feedback = "Password can only contain letters and numbers.";
+        }
         else
         {
-            feedback = databaseManager.RegisterUser(username, password);
+            bool success = databaseManager.RegisterUser(username, password, out feedback);
+
+            if (success)
+            {
+                feedback = "";
+                panelsManager.ShowLogin();
+            }
         }
 
         feedbackText.text = feedback;
+        Debug.Log("RegisterManager escribe: " + feedbackText.text);
     }
 
     private void TogglePasswordVisibility(bool isVisible)
@@ -72,5 +84,20 @@ public class RegisterManager : MonoBehaviour
         password2Input.contentType = isVisible ? TMP_InputField.ContentType.Standard : TMP_InputField.ContentType.Password;
 
         password2Input.ForceLabelUpdate();
+    }
+
+    private bool IsValidPassword(string password)
+    {
+        foreach (char character in password)
+        {
+            if (!((character >= 'A' && character <= 'Z') ||
+                  (character >= 'a' && character <= 'z') ||
+                  (character >= '0' && character <= '9')))
+            {
+                return false;
+            }
+        }
+
+        return true;
     }
 }
