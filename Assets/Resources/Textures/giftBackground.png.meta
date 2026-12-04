@@ -1,0 +1,1989 @@
+fileFormatVersion: 2
+guid: 23565ebaa7ab6514d8a6f9c3b497f156
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8967755583886058780
+    second: giftBackground_0
+  - first:
+      213: -705242976736596792
+    second: giftBackground_1
+  - first:
+      213: -3883270680783239942
+    second: giftBackground_2
+  - first:
+      213: -5577420699562076382
+    second: giftBackground_3
+  - first:
+      213: 1143341092886641041
+    second: giftBackground_4
+  - first:
+      213: -1718267403310035734
+    second: giftBackground_5
+  - first:
+      213: 5097391967341786396
+    second: giftBackground_6
+  - first:
+      213: 7914777522447226015
+    second: giftBackground_7
+  - first:
+      213: -6143257289633372779
+    second: giftBackground_8
+  - first:
+      213: -8905764529213201215
+    second: giftBackground_9
+  - first:
+      213: 1232751900190381715
+    second: giftBackground_10
+  - first:
+      213: 8749984635998483175
+    second: giftBackground_11
+  - first:
+      213: -7531002774534889352
+    second: giftBackground_12
+  - first:
+      213: -8773149127944239899
+    second: giftBackground_13
+  - first:
+      213: -440782103215820478
+    second: giftBackground_14
+  - first:
+      213: 4522622450454368571
+    second: giftBackground_15
+  - first:
+      213: -755520441684577377
+    second: giftBackground_16
+  - first:
+      213: 4555950037757039762
+    second: giftBackground_17
+  - first:
+      213: -3178140938785462739
+    second: giftBackground_18
+  - first:
+      213: -232530296928556663
+    second: giftBackground_19
+  - first:
+      213: -6000577610783591508
+    second: giftBackground_20
+  - first:
+      213: 4036367830584437013
+    second: giftBackground_21
+  - first:
+      213: 8011574913867263052
+    second: giftBackground_22
+  - first:
+      213: 4536907292481219686
+    second: giftBackground_23
+  - first:
+      213: 2896036659960578742
+    second: giftBackground_24
+  - first:
+      213: 1316525397205970232
+    second: giftBackground_25
+  - first:
+      213: -5683627987652001007
+    second: giftBackground_26
+  - first:
+      213: 825050848439437389
+    second: giftBackground_27
+  - first:
+      213: -1805098434566169781
+    second: giftBackground_28
+  - first:
+      213: -6112498603454102677
+    second: giftBackground_29
+  - first:
+      213: -3493548454300207360
+    second: giftBackground_30
+  - first:
+      213: -1024756102540318076
+    second: giftBackground_31
+  - first:
+      213: 2634836754391259181
+    second: giftBackground_32
+  - first:
+      213: -6365857462445933063
+    second: giftBackground_33
+  - first:
+      213: 467395124192692011
+    second: giftBackground_34
+  - first:
+      213: -6128094806620760325
+    second: giftBackground_35
+  - first:
+      213: -2056874279794331430
+    second: giftBackground_36
+  - first:
+      213: -6020422893074252504
+    second: giftBackground_37
+  - first:
+      213: -6138624202273807535
+    second: giftBackground_38
+  - first:
+      213: 1632541945430020071
+    second: giftBackground_39
+  - first:
+      213: -3130593763021902480
+    second: giftBackground_40
+  - first:
+      213: 2327570657898455185
+    second: giftBackground_41
+  - first:
+      213: 8639704549153868172
+    second: giftBackground_42
+  - first:
+      213: 8517171947054450596
+    second: giftBackground_43
+  - first:
+      213: -753261994442681628
+    second: giftBackground_44
+  - first:
+      213: 5978490673548976795
+    second: giftBackground_45
+  - first:
+      213: -1911553870911713515
+    second: giftBackground_46
+  - first:
+      213: -3245774283162305606
+    second: giftBackground_47
+  - first:
+      213: 6876719963846066162
+    second: giftBackground_48
+  - first:
+      213: 4691289300940613102
+    second: giftBackground_49
+  - first:
+      213: 5842702029009828833
+    second: giftBackground_50
+  - first:
+      213: 3692960999300756485
+    second: giftBackground_51
+  - first:
+      213: -118225144563820525
+    second: giftBackground_52
+  - first:
+      213: -2039802936955318074
+    second: giftBackground_53
+  - first:
+      213: -4378308977130607619
+    second: giftBackground_54
+  - first:
+      213: 2402798979991521917
+    second: giftBackground_55
+  - first:
+      213: -8421891380246900604
+    second: giftBackground_56
+  - first:
+      213: -4682808243150704963
+    second: giftBackground_57
+  - first:
+      213: -1026846848613466523
+    second: giftBackground_58
+  - first:
+      213: 1713521929701739933
+    second: giftBackground_59
+  - first:
+      213: -1545491806570732474
+    second: giftBackground_60
+  - first:
+      213: 5433826031609083570
+    second: giftBackground_61
+  - first:
+      213: -4852715909028923729
+    second: giftBackground_62
+  - first:
+      213: -1216649054487418228
+    second: giftBackground_63
+  - first:
+      213: -8004421527893011748
+    second: giftBackground_64
+  - first:
+      213: -1081448861012375989
+    second: giftBackground_65
+  - first:
+      213: -296495602635000834
+    second: giftBackground_66
+  - first:
+      213: -735540007350321027
+    second: giftBackground_67
+  - first:
+      213: 5233263145756634501
+    second: giftBackground_68
+  - first:
+      213: 3071387309834003287
+    second: giftBackground_69
+  - first:
+      213: 5951418416909568821
+    second: giftBackground_70
+  - first:
+      213: 7695788512285023940
+    second: giftBackground_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: giftBackground_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1708
+        width: 321
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15ed0ab03ed37c70800000000000000
+      internalID: 8967755583886058780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_1
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1708
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cca64bcf397636f0800000000000000
+      internalID: -705242976736596792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_2
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 1708
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4c939e3e9db1ac0800000000000000
+      internalID: -3883270680783239942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_3
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 1708
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22711b79c650992b0800000000000000
+      internalID: -5577420699562076382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_4
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 1708
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1997d929aa6fddf00800000000000000
+      internalID: 1143341092886641041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_5
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 1708
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec829486ec7728e0800000000000000
+      internalID: -1718267403310035734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_6
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 1708
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c153656bcf29db640800000000000000
+      internalID: 5097391967341786396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_7
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 1708
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9496bde830f6dd60800000000000000
+      internalID: 7914777522447226015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_8
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 1708
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595e29f1b04cebaa0800000000000000
+      internalID: -6143257289633372779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_9
+      rect:
+        serializedVersion: 2
+        x: 2879
+        y: 1708
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c429fe685e586480800000000000000
+      internalID: -8905764529213201215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_10
+      rect:
+        serializedVersion: 2
+        x: 3199
+        y: 1708
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3961903625d9b1110800000000000000
+      internalID: 1232751900190381715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_11
+      rect:
+        serializedVersion: 2
+        x: 3519
+        y: 1708
+        width: 321
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2b0d2caa03e6970800000000000000
+      internalID: 8749984635998483175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1363
+        width: 321
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870ed55a0e08c7790800000000000000
+      internalID: -7531002774534889352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_13
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1363
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e40b5ba9538f3680800000000000000
+      internalID: -8773149127944239899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_14
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 1363
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241b872330702e9f0800000000000000
+      internalID: -440782103215820478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_15
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 1363
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b311a84282593ce30800000000000000
+      internalID: 4522622450454368571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_16
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 1363
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9338d4492ad385f0800000000000000
+      internalID: -755520441684577377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_17
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 1363
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2949feebb6cf93f30800000000000000
+      internalID: 4555950037757039762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_18
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 1363
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26e09997a9f4e3d0800000000000000
+      internalID: -3178140938785462739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_19
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 1363
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989ae0c4de2e5ccf0800000000000000
+      internalID: -232530296928556663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_20
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 1363
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3f416947aa9bca0800000000000000
+      internalID: -6000577610783591508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_21
+      rect:
+        serializedVersion: 2
+        x: 2879
+        y: 1363
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519acc4082f040830800000000000000
+      internalID: 4036367830584437013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_22
+      rect:
+        serializedVersion: 2
+        x: 3199
+        y: 1363
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c2d70efe4de2f60800000000000000
+      internalID: 8011574913867263052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_23
+      rect:
+        serializedVersion: 2
+        x: 3519
+        y: 1363
+        width: 321
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ce83b152556fe30800000000000000
+      internalID: 4536907292481219686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1015
+        width: 321
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b285759ff9c03820800000000000000
+      internalID: 2896036659960578742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 692
+        width: 321
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ded3e9fdc354210800000000000000
+      internalID: 1316525397205970232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_26
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1015
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113c8885572bf11b0800000000000000
+      internalID: -5683627987652001007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_27
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 692
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d480ed6106b237b00800000000000000
+      internalID: 825050848439437389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_28
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 1015
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bd11f998003f6e0800000000000000
+      internalID: -1805098434566169781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_29
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 692
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b630c03d7ea0c2ba0800000000000000
+      internalID: -6112498603454102677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_30
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 1015
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00732dfb03c648fc0800000000000000
+      internalID: -3493548454300207360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_31
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 692
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48aabae01c557c1f0800000000000000
+      internalID: -1024756102540318076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_32
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 1015
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2852a27112d09420800000000000000
+      internalID: 2634836754391259181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_33
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 692
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdf32c9d5ee7a7a0800000000000000
+      internalID: -6365857462445933063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_34
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 1015
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27414b93658c7600800000000000000
+      internalID: 467395124192692011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_35
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 692
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6147dcd32a4faa0800000000000000
+      internalID: -6128094806620760325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_36
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 1015
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0b8358db38473e0800000000000000
+      internalID: -2056874279794331430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_37
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 692
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82dfdacb649237ca0800000000000000
+      internalID: -6020422893074252504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_38
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 1015
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153aad5dfc93fcaa0800000000000000
+      internalID: -6138624202273807535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_39
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 692
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef0842ff34f7a610800000000000000
+      internalID: 1632541945430020071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_40
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 1015
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07da6032f85ed84d0800000000000000
+      internalID: -3130593763021902480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_41
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 692
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190e8ad6e213d4020800000000000000
+      internalID: 2327570657898455185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_42
+      rect:
+        serializedVersion: 2
+        x: 2879
+        y: 1015
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8984a8238566e770800000000000000
+      internalID: 8639704549153868172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_43
+      rect:
+        serializedVersion: 2
+        x: 2879
+        y: 692
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a74a1b82c2133670800000000000000
+      internalID: 8517171947054450596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_44
+      rect:
+        serializedVersion: 2
+        x: 3199
+        y: 1015
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2117ef430eb85f0800000000000000
+      internalID: -753261994442681628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_45
+      rect:
+        serializedVersion: 2
+        x: 3199
+        y: 692
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b926fd9979dd7f250800000000000000
+      internalID: 5978490673548976795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_46
+      rect:
+        serializedVersion: 2
+        x: 3519
+        y: 1015
+        width: 321
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fc84bd1ebc875e0800000000000000
+      internalID: -1911553870911713515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_47
+      rect:
+        serializedVersion: 2
+        x: 3519
+        y: 692
+        width: 321
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb330f7c71b4f2d0800000000000000
+      internalID: -3245774283162305606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 347
+        width: 321
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffb1e86f540f6f50800000000000000
+      internalID: 6876719963846066162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_49
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 347
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5e72183ceca1140800000000000000
+      internalID: 4691289300940613102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_50
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 347
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebb5971a82751150800000000000000
+      internalID: 5842702029009828833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_51
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 347
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50471b47678004330800000000000000
+      internalID: 3692960999300756485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_52
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 347
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31811ce7bdafb5ef0800000000000000
+      internalID: -118225144563820525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_53
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 347
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0daf2490a21b3e0800000000000000
+      internalID: -2039802936955318074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_54
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 347
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbe93dbe2f1d33c0800000000000000
+      internalID: -4378308977130607619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_55
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 347
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ac01511f4785120800000000000000
+      internalID: 2402798979991521917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_56
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 347
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4809577296e6f1b80800000000000000
+      internalID: -8421891380246900604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_57
+      rect:
+        serializedVersion: 2
+        x: 2879
+        y: 347
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe2bb3a6b2530fb0800000000000000
+      internalID: -4682808243150704963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_58
+      rect:
+        serializedVersion: 2
+        x: 3199
+        y: 347
+        width: 322
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e3aad4b38efb1f0800000000000000
+      internalID: -1026846848613466523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_59
+      rect:
+        serializedVersion: 2
+        x: 3519
+        y: 347
+        width: 321
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9dc6becd17a7c710800000000000000
+      internalID: 1713521929701739933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 321
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644231ae36f4d8ae0800000000000000
+      internalID: -1545491806570732474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_61
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 0
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b674517cf3d86b40800000000000000
+      internalID: 5433826031609083570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_62
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 0
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6b17e6790b7acb0800000000000000
+      internalID: -4852715909028923729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_63
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 0
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a66fa81289d1fe0800000000000000
+      internalID: -1216649054487418228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_64
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 0
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2927597059ae090800000000000000
+      internalID: -8004421527893011748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_65
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 0
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b464b9c9dfbedf0f0800000000000000
+      internalID: -1081448861012375989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_66
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 0
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3b97ff1d2a2ebf0800000000000000
+      internalID: -296495602635000834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_67
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 0
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70cbc7a246dac5f0800000000000000
+      internalID: -735540007350321027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_68
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 0
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58da7f2aa1940a840800000000000000
+      internalID: 5233263145756634501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_69
+      rect:
+        serializedVersion: 2
+        x: 2879
+        y: 0
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7536c424c72cf9a20800000000000000
+      internalID: 3071387309834003287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_70
+      rect:
+        serializedVersion: 2
+        x: 3199
+        y: 0
+        width: 322
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bcc99a48fa79250800000000000000
+      internalID: 5951418416909568821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giftBackground_71
+      rect:
+        serializedVersion: 2
+        x: 3519
+        y: 0
+        width: 321
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ced74db0eeecca60800000000000000
+      internalID: 7695788512285023940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      giftBackground_0: 8967755583886058780
+      giftBackground_1: -705242976736596792
+      giftBackground_10: 1232751900190381715
+      giftBackground_11: 8749984635998483175
+      giftBackground_12: -7531002774534889352
+      giftBackground_13: -8773149127944239899
+      giftBackground_14: -440782103215820478
+      giftBackground_15: 4522622450454368571
+      giftBackground_16: -755520441684577377
+      giftBackground_17: 4555950037757039762
+      giftBackground_18: -3178140938785462739
+      giftBackground_19: -232530296928556663
+      giftBackground_2: -3883270680783239942
+      giftBackground_20: -6000577610783591508
+      giftBackground_21: 4036367830584437013
+      giftBackground_22: 8011574913867263052
+      giftBackground_23: 4536907292481219686
+      giftBackground_24: 2896036659960578742
+      giftBackground_25: 1316525397205970232
+      giftBackground_26: -5683627987652001007
+      giftBackground_27: 825050848439437389
+      giftBackground_28: -1805098434566169781
+      giftBackground_29: -6112498603454102677
+      giftBackground_3: -5577420699562076382
+      giftBackground_30: -3493548454300207360
+      giftBackground_31: -1024756102540318076
+      giftBackground_32: 2634836754391259181
+      giftBackground_33: -6365857462445933063
+      giftBackground_34: 467395124192692011
+      giftBackground_35: -6128094806620760325
+      giftBackground_36: -2056874279794331430
+      giftBackground_37: -6020422893074252504
+      giftBackground_38: -6138624202273807535
+      giftBackground_39: 1632541945430020071
+      giftBackground_4: 1143341092886641041
+      giftBackground_40: -3130593763021902480
+      giftBackground_41: 2327570657898455185
+      giftBackground_42: 8639704549153868172
+      giftBackground_43: 8517171947054450596
+      giftBackground_44: -753261994442681628
+      giftBackground_45: 5978490673548976795
+      giftBackground_46: -1911553870911713515
+      giftBackground_47: -3245774283162305606
+      giftBackground_48: 6876719963846066162
+      giftBackground_49: 4691289300940613102
+      giftBackground_5: -1718267403310035734
+      giftBackground_50: 5842702029009828833
+      giftBackground_51: 3692960999300756485
+      giftBackground_52: -118225144563820525
+      giftBackground_53: -2039802936955318074
+      giftBackground_54: -4378308977130607619
+      giftBackground_55: 2402798979991521917
+      giftBackground_56: -8421891380246900604
+      giftBackground_57: -4682808243150704963
+      giftBackground_58: -1026846848613466523
+      giftBackground_59: 1713521929701739933
+      giftBackground_6: 5097391967341786396
+      giftBackground_60: -1545491806570732474
+      giftBackground_61: 5433826031609083570
+      giftBackground_62: -4852715909028923729
+      giftBackground_63: -1216649054487418228
+      giftBackground_64: -8004421527893011748
+      giftBackground_65: -1081448861012375989
+      giftBackground_66: -296495602635000834
+      giftBackground_67: -735540007350321027
+      giftBackground_68: 5233263145756634501
+      giftBackground_69: 3071387309834003287
+      giftBackground_7: 7914777522447226015
+      giftBackground_70: 5951418416909568821
+      giftBackground_71: 7695788512285023940
+      giftBackground_8: -6143257289633372779
+      giftBackground_9: -8905764529213201215
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
